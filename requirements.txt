@@ -1,0 +1,5 @@
+# Qiskit 2.3 added gridsynth_rz; 2.4 made gridsynth the default Rz synthesis;
+# 2.5 added generate_preset_clifford_t_pass_manager (used automatically if present).
+qiskit>=2.3
+numpy>=1.24
+matplotlib>=3.7
