@@ -121,34 +121,7 @@ RL_PAPER_TCOUNT = {"Toffoli": 7, "Controlled-S": 3}
 
 Then rerun the script. The figure adds a third bar group automatically.
 
-## Putting it on GitHub
 
-```bash
-git init
-git add .
-git commit -m "Clifford+T synthesis experiments for CIS 655"
-```
-
-**With the GitHub CLI:**
-
-```bash
-gh repo create clifford-t-synthesis --public --source=. --push
-```
-
-**Without the GitHub CLI:** create an empty repo on github.com first, then run:
-
-```bash
-git remote add origin https://github.com/<your-username>/clifford-t-synthesis.git
-git branch -M main
-git push -u origin main
-```
-
-Commit the `figures/` and `results/` folders after a full run, so visitors can see the outputs
-without running anything. After the run you can embed figures in this README:
-
-```markdown
-![T-count vs precision](figures/fig1_tcount_vs_precision.png)
-```
 
 ## References
 
